@@ -203,6 +203,12 @@ h3{font-size:1.2rem;}
   .section{padding:64px 0;}
 }
 
+html body .brand::before{transition:none !important;}
+html body .brand .logo path,html body .brand .logo rect{transition:none !important;}
+.uc-note{display:flex;align-items:center;gap:14px;padding:14px 18px;background:#E8743B;color:#121D29;border:2px solid #121D29;font-family:var(--mono);font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;line-height:1.3;}
+.uc-note::before{content:"";flex:0 0 auto;width:34px;height:20px;background:repeating-linear-gradient(-45deg,#121D29 0 5px,#E8743B 5px 10px);border:1px solid #121D29;}
+html body .titleblock .tb-row > div{min-width:0;overflow-wrap:anywhere;}
+@media (max-width:560px){html body .titleblock .tb-row{grid-template-columns:minmax(0,1fr);}html body .titleblock .tb-row > div:first-child{border-right:none;padding-bottom:0;}}
 html body #top .cta-row .btn-ghost{background:var(--navy);}
 html body #top .cta-row .btn-ghost:hover,html body #top .cta-row .btn-ghost:focus-visible{background:#fff;color:var(--navy);border-color:#fff;}
 html body .next-band .wrap{align-items:flex-end;}
@@ -315,7 +321,7 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <h1 style="max-width: 682px">We create drawings you can design, build, and market from.</h1>
-      <p class="lede">As-built documentation and drafting support for architecture firms, contractors, interior designers and realtors.</p>
+      <p class="lede">As-built documentation and drafting support for architecture firms, contractors, interior designers, realtors and owners.</p>
       <div class="cta-row">
         <a href="contact.html" class="btn btn-orange">Request a quote</a>
         <a href="services.html" class="btn btn-ghost">View services</a>
@@ -382,7 +388,7 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
         <p>As-built survey and drafting of exterior and interior for a small residential remodel and addition.</p>
         <span class="text-link">View project →</span>
       </a>
-      <a class="work-card" href="project-raising-canes.html">
+      <a class="work-card" href="project-drive-thru-restaurant.html">
         <img src="images/drive-thru-cover.jpg" alt="Restaurant building exterior with tile awnings, street view" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-bottom: 4px solid #E8743B">
         <span class="tag">QSR / Restaurant</span>
         <h3>Drive-Thru Restaurant Remodel</h3>
@@ -417,7 +423,7 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
       <div class="step"><span class="num">01 / Field Visit</span><h3>Site measure</h3><p>On-site measurement and documentation of existing conditions through photos or videos.</p></div>
       <div class="step"><span class="num">02 / Documentation</span><h3>Field notes &amp; photos</h3><p>Detailed notes and photo reference organized for accurate translation into CAD.</p></div>
       <div class="step"><span class="num">03 / Drafting</span><h3>CAD production</h3><p>As-built drawings (plans, elevations, sections, schedules, etc.) drafted to your firm's layer standards and formats.</p></div>
-      <div class="step"><span class="num">04 / Delivery</span><h3>Review &amp; handoff</h3><p>Markup review in Bluebeam, revisions, and final delivery in your preferred file format like AutoCAD .dwg</p></div>
+      <div class="step"><span class="num">04 / Delivery</span><h3>Review &amp; handoff</h3><p>Markup review in Bluebeam, revisions completed by client, and final delivery in your preferred file format like AutoCAD .dwg</p></div>
     </div>
   </div>
 </section>
@@ -427,7 +433,7 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
     <div class="split">
       <div class="main">
         <span class="eyebrow">OUR CREDENTIALS</span>
-        <h2 style="margin-bottom:8px;">We have experience with project management, building permitting, and commercial and single-family residential as-builts.</h2>
+        <h2 style="margin-bottom:8px;">We have experience with commercial and single-family residential as-builts.</h2>
         <a class="text-link" href="about.html">More about us →</a>
       </div>
     </div>
@@ -438,13 +444,13 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">WHO WE WORK WITH</span>
-      <h2>Built for teams that need accurate drawings for designing, permitting and marketing.</h2>
+      <h2>Built for teams &amp; owners that need accurate drawings for designing, permitting and marketing.</h2>
     </div>
     <div class="cards cards-4">
       <div class="card dim"><span class="label">Small &amp; Mid-Size Firms</span><p>Overflow drafting and field measurements when in-house teams are at capacity.</p></div>
       <div class="card dim"><span class="label">General Contractors</span><p>Existing conditions documentation ahead of permitting and remodel scopes.</p></div>
       <div class="card dim"><span class="label">Interior Designers &amp; Real Estate Agents</span><p>Accurate measured floor plans and existing-conditions drawings to plan design concepts, support renderings, and market listings with confidence.</p></div>
-      <div class="card dim"><span class="label">Property Owners</span><p>Measured existing-conditions plans prepared directly for you, ready to hand off to the architect or designer you've hired, so your project starts from an accurate set of drawings.</p></div>
+      <div class="card dim"><span class="label">Property Owners</span><p>As-built plans prepared directly for home owners, ready to hand off directly to their hired architect or designer as a starting point for their projects.</p></div>
     </div>
   </div>
 </section>
