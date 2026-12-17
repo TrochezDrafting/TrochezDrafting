@@ -51,8 +51,6 @@ h3{font-size:1.2rem;}
 .brand:hover::before,.brand:focus-visible::before{transform:scaleX(1);}
 .brand .logo{position:relative;height:54px;width:auto;}
 .brand .logo path,.brand .logo rect{transition:fill .3s ease .15s;}
-.brand:hover .logo path,.brand:hover .logo rect,.brand:focus-visible .logo path,.brand:focus-visible .logo rect{fill:#FFFFFF !important;}
-.brand:hover .logo > g:nth-of-type(2) path,.brand:hover .logo > g:nth-of-type(3) rect:nth-of-type(2),.brand:focus-visible .logo > g:nth-of-type(2) path,.brand:focus-visible .logo > g:nth-of-type(3) rect:nth-of-type(2){fill:#E8743B !important;}
 @media (prefers-reduced-motion:reduce){.brand::before,.brand .logo path,.brand .logo rect{transition:none !important;}}
 .nav-links{display:flex;gap:4px;align-items:center;font-size:14px;}
 .nav-links a{padding:10px 14px;}
@@ -271,6 +269,11 @@ html body #project-photos,html body #project-deliverables{scroll-margin-top:147p
 .form-sent.show{display:block;}
 @media (max-width:640px){.inquiry .row{grid-template-columns:1fr;}}
 .gallery-nav .count{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:#5F6670;min-width:64px;text-align:center;}
+
+html body .brand::before,html body .brand::after{content:"";position:absolute;top:12%;bottom:12%;left:auto;right:auto;width:2px;height:auto;background:#E8743B;transform:none !important;opacity:0;transition:none !important;}
+html body .brand::before{left:0;}
+html body .brand::after{right:0;}
+html body .brand:hover::before,html body .brand:hover::after,html body .brand:focus-visible::before,html body .brand:focus-visible::after{opacity:1;}
 </style>
 </head>
 <body>
